@@ -1,4 +1,5 @@
- How to Enable Strict Mode
+№
+How to Enable Strict Mode
 
 Standard (strict, no shuffling)
 
